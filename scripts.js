@@ -12,7 +12,7 @@ while (i >= 0) {
     } else if (i === 0) {
         para.textContent = "Blast Off";
     } else {
-        para.textContent = "i";
+        para.textContent = i;
     }
 
     output.appendChild(para);
